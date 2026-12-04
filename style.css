@@ -1,0 +1,72 @@
+
+body {
+    background-color: #fff9e6;
+    font-family: Arial;
+    text-align: center;
+}
+
+h1 {
+    color: #b59b42;
+}
+
+h2 {
+    color: #b59b42;
+}
+
+form {
+    background-color: white;
+    padding: 15px;
+    margin: 15px auto;
+    width: 300px;
+    border: 1px solid #d6c68b;
+    border-radius: 0;
+}
+
+input {
+    padding: 7px;
+    margin: 5px;
+}
+
+button {
+    background-color: #e8d58a;
+    color: black;
+    padding: 8px 15px;
+    border: 1px solid #c9b76e;
+    border-radius: 0;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #dfc76d;
+}
+
+table {
+    margin: auto;
+    background-color: white;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 10px;
+}
+
+th {
+    background-color: #f5edcf;
+}
+
+body.errou {
+    background-color: lightcoral;
+}
+
+body.acertou {
+    background-color: lightgreen;
+}
+
+#fimJogo {
+    background-color: white;
+    border: 2px solid green;
+    border-radius: 0;
+    padding: 20px;
+    margin: 20px auto;
+    width: 300px;
+}

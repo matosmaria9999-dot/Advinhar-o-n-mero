@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <title>Jogo de Adivinhar</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <h1>Adivinhar o Número</h1>
+
+    <p>Tenta descobrir o número entre 1 e 10.</p>
+
+    <h2>Jogador</h2>
+
+    <form id="formNome">
+        <label>Nome do jogador:</label>
+        <input type="text" id="nome" required>
+        <button type="submit">Guardar nome</button>
+    </form>
+
+    <h2>Saldo</h2>
+
+    <form id="formCarregar">
+        <input type="number" id="carregar" min="1" placeholder="Valor a carregar">
+        <button type="submit">Carregar saldo</button>
+    </form>
+
+    <p>Saldo disponível: <span id="saldo">100</span> créditos</p>
+
+    <h2>Fazer uma aposta</h2>
+
+    <form id="formJogo">
+
+        <label>Escolhe um número entre 1 e 10:</label>
+        <input type="number" id="numero" min="1" max="10" required>
+
+        <br><br>
+
+        <label>Valor da aposta:</label>
+        <input type="number" id="aposta" min="0.01" step="0.01" required>
+
+        <br><br>
+
+        <label>
+            <input type="checkbox" id="dicas">
+            Jogar com dicas
+        </label>
+
+        <br><br>
+
+        <button type="submit" id="botaoApostar">
+            Apostar
+        </button>
+
+    </form>
+
+    <h3 id="mensagem"></h3>
+
+    <p>
+        Número de tentativas:
+        <span id="tentativas">0</span>
+    </p>
+
+    <h2>Histórico de apostas</h2>
+
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Tentativa</th>
+                <th>Número escolhido</th>
+                <th>Aposta</th>
+                <th>Resultado</th>
+            </tr>
+        </thead>
+
+        <tbody id="historico">
+        </tbody>
+    </table>
+
+    <div id="fimJogo" hidden>
+
+        <h2>Fim do jogo!</h2>
+
+        <h3>Cheque</h3>
+
+        <p>Nome: <span id="nomeCheque"></span></p>
+
+        <p>
+            Prémio:
+            <span id="premioCheque"></span> créditos
+        </p>
+
+        <button onclick="location.reload()">
+            Jogar novamente
+        </button>
+
+    </div>
+
+</body>
+</html>
